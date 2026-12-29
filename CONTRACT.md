@@ -48,7 +48,7 @@ Matchmaking (`/api/play`)
 - `POST /play/rooms` `{ team, format, maxPlayers 2-8, fillWithCpu, tournament }` -> Room. `GET /play/rooms/:code`, `POST /play/rooms/:code/join` `{ team }`, `PATCH /play/rooms/:code/team`, `PATCH /play/rooms/:code/settings` (host), `POST /play/rooms/:code/ready`, `POST /play/rooms/:code/start` (host, 2+ humans), `POST /play/rooms/:code/leave` (host leaving passes the host to the next player), `POST /play/rooms/:code/kick` `{ userId }` (host), `POST /play/rooms/:code/rematch` (after a game: room goes back to open with the same people).
 - Room: `{ code, status: 'open'|'playing'|'closed', hostId, format, tournament, maxPlayers, fillWithCpu, players: [{ userId, name, team, ready, host, online }], game?: GameTicket }`. Code: 6 chars from `ABCDEFGHJKMNPQRSTUVWXYZ23456789`. Rooms expire after 30 min idle.
 - A user is in one place at a time and the latest choice wins: joining the queue or a room leaves the old waiting room or queue. Only a match under way answers 409 `IN_GAME`.
-- `GET /play/active` -> `{ game: GameTicket | null }` so a reopened app can rejoin. `DELETE /play/active` -> 204: quit the live game (and its room) for good; the computer plays the seat on.
+- `GET /play/active` -> `{ game: GameTicket | null, roomCode? }` so a reopened app can rejoin. `DELETE /play/active` -> 204: quit the live game (and its room) for good; the computer plays the seat on.
 - GameTicket: `{ gameId, seat, ticket, wsPath }`. `ticket` = base64url(JSON{gameId, seat, userId, exp}) + "." + base64url(HMAC-SHA256(payload, TICKET_SECRET)), valid 3h. `wsPath` = `/api/game/ws`.
 - Two players may not have the same team name (case-insensitive) or colour in one game: append " 2" / pick a free colour when the game is created.
 
