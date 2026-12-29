@@ -23,7 +23,7 @@ Things only the owner can do: create the developer account, accept the terms, an
 
 What their reviewers look at first: does it start quickly, is it clear in the first minute, does it fit all their frame sizes, is the sound muted when the site asks. The numbers they publish for Basic Launch are roughly 10 minutes average play time and 10 to 15 percent of players back the next day.
 
-After Basic Launch, set `CRAZYGAMES_GAME_ID` on the identity service so portal logins are checked against this game.
+Set `CRAZYGAMES_GAME_ID` on the identity service as soon as the game has an id. Until then portal logins are refused and everyone on the portal plays as a guest.
 
 ## Website
 
