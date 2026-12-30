@@ -33,7 +33,7 @@ Everything must be playable with no page scroll at 907x510, 821x462, 800x450 (ph
 - **shell = portal** (CrazyGames): no landing page, no outbound links, no fullscreen button, straight to the home with one-tap "Play now".
 
 ## Screens
-Home (mode cards: Play now, Same device, Online, Friends) · Setup (format, teams, CPU toggles) · Queue (seats filling, countdown) · Room (code big enough to read aloud, share, seats) · Auction · Squads review · Line-up · Toss · Match (3D scene full bleed with HUD over it) · Over/innings break · Scorecard · Bracket/table · Awards (podium, best and flop buys) · Career · Ranks · Settings · How to play.
+Home (mode cards: Play now, Same device, Online, Friends) · Setup (format, teams, difficulty; Same device also asks how many people) · Queue (seats filling, countdown) · Room (code big enough to read aloud, share, seats) · Auction · Squads review · Line-up · Toss · Match (3D scene full bleed with HUD over it) · Over/innings break · Scorecard · Bracket/table · Awards (podium, best and flop buys) · Career · Ranks · Settings · How to play.
 
 - **Auction, landscape:** lot card centre with hammer ring timer and big bid; my paddle (BID +amount, PASS) bottom centre within thumb reach; rivals as paddles across the top that raise when they bid; my squad needs (keeper, bowlers, slots, purse) on the left; last sales on the right. Portrait: rivals strip, card, needs strip, paddle.
 - **Match:** scoreboard top, batter and bowler plates bottom corners, choices bottom centre: four intents when batting, four deliveries when bowling, with quota pips and a small "beats / loses to" hint. Timing bar (offline, batting only) during the run-up: a marker sweeps, tap in the brass zone.
